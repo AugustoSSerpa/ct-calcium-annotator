@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# never commit imaging data or annotations
+*.nii
+*.nii.gz
+*.dcm
+log.csv
+data/
+out/

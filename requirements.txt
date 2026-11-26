@@ -1,0 +1,6 @@
+numpy
+pandas
+scipy
+SimpleITK
+pyqtgraph
+PySide6
